@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>도면뷰어</title>
+<meta name="claude:search" content="글리가 만드는 안드로이드 앱 도면뷰어를 소개하는 웹사이트. DWG·DXF 도면과 STEP 등 3D 모델을 휴대폰에서 여는 앱의 실제 화면, 지원 형식, 기능과 광고 방식을 보여 준다. 주황색 바탕에 휴대폰 화면이 놓인 한국어 제품 소개 페이지.">
+<meta name="description" content="DWG·DXF 도면과 STEP·IGES·STL 3D 모델을 휴대폰에서 바로 여는 안드로이드 앱, 도면뷰어. 글리가 만듭니다.">
+<link rel="stylesheet" href="style.css"></head><body>
+<style>
+.hero{background:var(--hot);color:var(--on)}
+.hero .in{max-width:1200px;margin:auto;padding:clamp(12px,3vw,40px) max(5vw,20px) 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(20px,4vw,60px);align-items:center}
+.hero h1{font-size:clamp(35px,5vw,58px);line-height:1.1}.hero p{font-size:18px;margin-top:18px;max-width:30em}.hero .st{font-weight:700;margin-top:22px;display:inline-block;background:var(--on);color:#fff;padding:9px 16px;border-radius:6px;font-size:15.5px}
+.ph{display:block;width:100%;height:auto;border:7px solid #15181c;border-radius:30px;background:#15181c}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:clamp(10px,2vw,22px);height:clamp(330px,44vw,560px);overflow:hidden;align-items:start}.duo img:last-child{margin-top:clamp(24px,5vw,64px)}
+@media(max-width:640px){.hero .in{grid-template-columns:minmax(0,1fr)}.duo{height:370px}}
+</style>
+<header class="hero"><nav><a href="index.html"><b>글리</b></a><div><a href="#app">기능</a><a href="#files">지원 형식</a><a href="privacy.html">개인정보처리방침</a></div></nav>
+<div class="in"><div><h1>2D 도면도 3D&nbsp;모델도 폰에서 바로</h1><p>도면뷰어는 DWG·DXF 도면과 STEP 같은 3D 파일을 여는 안드로이드 앱입니다. 현장에서 받은 파일을 열어 보고, 치수를 재고, 속을 잘라 볼 수 있습니다.</p><span class="st">구글 플레이 출시 준비 중</span></div>
+<div class="duo"><img class="ph" src="assets/2d.webp" width="624" height="1248" alt="도면뷰어에서 치수가 적힌 베어링 하우징 2D 도면을 연 화면"><img class="ph" src="assets/3d.webp" width="624" height="1248" alt="도면뷰어에서 베어링 하우징 3D 모델을 연 화면"></div></div></header>
+<main>
+<style>
+.cut{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(28px,6vw,90px);align-items:center}.cut ul{list-style:none;padding:0;margin-top:26px}.cut li{padding:17px 0;border-top:1px solid var(--line)}.cut li p{color:var(--soft)}
+@media(max-width:640px){.cut{grid-template-columns:minmax(0,1fr)}.cut img{max-width:250px;margin:auto;order:2}}
+</style>
+<section class="band" id="app"><div class="cut"><img class="ph" src="assets/cut.webp" width="624" height="1248" loading="lazy" alt="3D 모델을 X 방향으로 잘라 안쪽이 주황색으로 보이는 화면"><div><h2>돌려 보고, 자르고, 잽니다</h2><ul>
+<li><h3>단면</h3><p>X·Y·Z 방향으로 모델을 잘라 안쪽 구조를 봅니다. 잘린 면은 주황색으로 표시됩니다.</p></li>
+<li><h3>측정</h3><p>거리, 연속 거리, 면적, 각도, 반지름을 잽니다. 끝점과 중심에 맞춰 찍히고 mm·cm·m·inch로 바꿔 볼 수 있습니다.</p></li>
+<li><h3>레이어와 부품</h3><p>2D 도면은 레이어별로, 3D 모델은 부품별로 켜고 끕니다.</p></li>
+<li><h3>바로 열기</h3><p>메신저나 파일 앱에서 받은 도면을 도면뷰어로 바로 열 수 있습니다.</p></li></ul></div></div></section>
+<style>
+.fm{background:light-dark(#f1efeb,#20242a)}.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,70px);margin-top:30px}.two p.x{font-size:clamp(26px,3.7vw,44px);font-weight:800;line-height:1.25;letter-spacing:-.02em;margin-top:6px}.two span{color:var(--soft)}
+@media(max-width:560px){.two{grid-template-columns:minmax(0,1fr)}}
+.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,4vw,48px);margin-top:28px}.how p{color:var(--soft);margin-top:6px}@media(max-width:700px){.how{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band fm" id="files"><h2>열 수 있는 파일</h2><div class="two"><div><span>2D 도면</span><p class="x">DWG, DXF</p></div><div><span>3D 모델</span><p class="x">STEP, IGES, STL, OBJ, 3MF, FCStd</p></div></div></section>
+<section class="band"><h2>도면은 휴대폰 안에서만 처리합니다</h2><div class="how">
+<div><h3>서버로 보내지 않습니다</h3><p>파일 해석은 모두 휴대폰에서 합니다. 글리는 도면을 받거나 볼 수 없습니다.</p></div>
+<div><h3>가입이 없습니다</h3><p>이름이나 연락처를 묻지 않습니다. 설치하면 바로 쓸 수 있습니다.</p></div>
+<div><h3>무료이고, 광고가 있습니다</h3><p>파일을 고르는 화면과 도면을 닫은 뒤에만 나옵니다. 도면을 보고 재는 동안에는 나오지 않습니다.</p></div></div></section>
+</main>
+<footer class="band"><h2>문의</h2><dl><dt>상호</dt><dd>글리 (glee)</dd><dt>대표</dt><dd>이경호</dd><dt>이메일</dt><dd><a href="mailto:ehdvkflehd@gmail.com">ehdvkflehd@gmail.com</a></dd></dl><p><a href="index.html">글리 홈</a> &nbsp; <a href="privacy.html">개인정보처리방침</a></p></footer>
+</body></html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>글리</title>
+<meta name="claude:search" content="프로그램 회사 글리의 홈페이지. 만드는 프로그램의 종류, 첫 제품인 도면뷰어, 만드는 방식과 문의처를 소개한다. 파란 바탕에 코드 창과 휴대폰 앱 화면이 겹쳐 있는 한국어 회사 소개 페이지.">
+<meta name="description" content="글리는 모바일 앱, PC 프로그램, 업무 자동화 프로그램을 만드는 회사입니다.">
+<link rel="stylesheet" href="style.css"></head><body>
+<style>
+.hero{background:#2433d6;color:#fff;overflow:hidden}
+.hero .in{max-width:1240px;margin:auto;padding:clamp(16px,3vw,44px) max(5vw,20px) 0;display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(24px,4vw,60px);align-items:center}
+.hero h1{font-size:clamp(36px,5.2vw,62px);line-height:1.1}.hero p{font-size:18px;margin-top:18px;max-width:28em}
+.go{display:inline-flex;align-items:center;min-height:48px;margin-top:26px;padding:0 22px;background:#fff;color:#15181c;font-weight:700;text-decoration:none;border-radius:6px}.go:hover{background:#ffd9c7}
+.art{position:relative;height:clamp(340px,42vw,540px)}
+.win{position:absolute;left:0;top:6%;width:88%;background:#15181c;border-radius:12px;overflow:hidden;color:#e9e7e3}
+.win header{display:flex;gap:7px;align-items:center;padding:12px 15px;background:#262b32;font-size:14px}.win header s{width:11px;height:11px;border-radius:50%;background:#59616b}.win header s:first-child{background:#ff6b2c}.win header span{margin-left:8px}
+.win pre{margin:0;padding:18px 18px 60px;overflow:hidden;font:400 clamp(13px,1.15vw,15px)/1.75 Consolas,Menlo,"DejaVu Sans Mono",Pret,monospace}.win pre b{color:#ff9565;font-weight:400}.win pre i{color:#9aa3ad;font-style:normal}
+.ph{display:block;width:100%;height:auto;border:7px solid #15181c;border-radius:30px;background:#15181c}
+.art .ph{position:absolute;right:0;top:25%;width:clamp(170px,40%,255px);border-color:#0b0d10;outline:3px solid #2433d6}
+@media(max-width:700px){.hero .in{grid-template-columns:minmax(0,1fr)}.art{height:390px}}
+</style>
+<header class="hero"><nav><b>글리</b><div><a href="#make">만드는 것</a><a href="#product">제품</a><a href="#contact">문의</a></div></nav>
+<div class="in"><div><h1>필요한 프로그램을 만드는 회사</h1><p>글리는 모바일 앱과 PC 프로그램을 직접 기획하고 개발합니다. 일하면서 번거로웠던 순간을 프로그램으로 풀어냅니다.</p><a class="go" href="#product">첫 제품 보기</a></div>
+<div class="art"><div class="win" aria-hidden="true"><header><s></s><s></s><s></s><span>measure.js</span></header><pre><i>// 세 점을 찍으면 각도를 잽니다</i>
+<b>function</b> angle(a, b, c) {
+  <b>const</b> u = Math.atan2(a.y - b.y, a.x - b.x);
+  <b>const</b> v = Math.atan2(c.y - b.y, c.x - b.x);
+  <b>const</b> d = Math.abs(u - v) * 180 / Math.PI;
+  <b>return</b> d &gt; 180 ? 360 - d : d;
+}
+
+<i>// 도면을 닫으면 처음 화면으로</i>
+closeBtn.onclick = () =&gt; {
+  viewer.clear();
+  showHome();
+};</pre></div><img class="ph" src="assets/3d.webp" width="624" height="1248" alt="글리가 만든 도면뷰어 앱에서 3D 모델을 연 화면"></div></div></header>
+<main>
+<style>
+.kinds{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,56px);margin-top:34px}.kinds svg{width:100%;max-width:190px;height:auto;display:block;margin-bottom:18px}.kinds p{color:var(--soft);margin-top:6px}
+@media(max-width:640px){.kinds{grid-template-columns:minmax(0,1fr)}.kinds>div{display:grid;grid-template-columns:96px minmax(0,1fr);gap:0 20px}.kinds svg{grid-row:span 2;margin:0}}
+.f1{fill:#2433d6}.f2{fill:light-dark(#dfe2fb,#343c7c)}.f3{fill:#ff6b2c}.f4{fill:#fff}.l{fill:none;stroke:light-dark(#15181c,#f3f1ee);stroke-width:4}
+</style>
+<section class="band" id="make"><h2>이런 프로그램을 만듭니다</h2><div class="kinds">
+<div><svg viewBox="0 0 190 130" aria-hidden="true"><rect class="f2" x="0" y="20" width="190" height="110" rx="10"/><rect class="f1" x="62" y="4" width="66" height="122" rx="12"/><rect class="f4" x="70" y="18" width="50" height="60" rx="3"/><rect class="f3" x="70" y="84" width="50" height="16" rx="4"/><path d="M78 66l14-20 10 12 6-8 8 16z" class="f1"/><circle class="f4" cx="95" cy="113" r="5"/></svg><h3>모바일 앱</h3><p>휴대폰에서 바로 열고 바로 쓰는 안드로이드 앱</p></div>
+<div><svg viewBox="0 0 190 130" aria-hidden="true"><rect class="f2" x="0" y="20" width="190" height="110" rx="10"/><rect class="f1" x="24" y="6" width="142" height="92" rx="8"/><rect class="f4" x="33" y="24" width="124" height="65" rx="2"/><rect class="f3" x="33" y="24" width="34" height="65"/><path d="M76 38h70M76 52h52M76 66h62" stroke="#2433d6" stroke-width="6"/><path class="f1" d="M82 98h26l5 22H77z"/></svg><h3>PC 프로그램</h3><p>하는 일에 꼭 맞춘 윈도우 프로그램</p></div>
+<div><svg viewBox="0 0 190 130" aria-hidden="true"><rect class="f2" x="0" y="20" width="190" height="110" rx="10"/><path class="l" d="M50 40h45v50h45M95 65h45"/><rect class="f3" x="14" y="20" width="46" height="40" rx="6"/><rect class="f1" x="128" y="44" width="46" height="34" rx="6"/><rect class="f1" x="128" y="86" width="46" height="34" rx="6"/><path d="M140 61l8 8 14-15M140 103l8 8 14-15" fill="none" stroke="#fff" stroke-width="5"/><path d="M26 34h22M26 46h14" stroke="#15181c" stroke-width="5"/></svg><h3>업무 자동화</h3><p>매번 손으로 하던 정리와 반복 작업을 대신하는 프로그램</p></div></div></section>
+<style>
+.pr{background:var(--hot);color:var(--on);padding-bottom:0}.pr .g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,70px);align-items:center}.pr p{margin-top:14px;font-size:18px;max-width:30em}.pr .go{background:#15181c;color:#fff;margin-bottom:clamp(20px,5vw,70px)}.pr h2{font-size:clamp(32px,4.6vw,54px)}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:18px;height:clamp(300px,36vw,440px);overflow:hidden;align-items:start}.duo img:last-child{margin-top:44px}
+@media(max-width:640px){.pr .g{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band pr" id="product"><div class="g"><div><h2>도면뷰어</h2><p>DWG·DXF 도면과 STEP 같은 3D 모델을 휴대폰에서 여는 안드로이드 앱입니다. 치수를 재고, 모델을 잘라 속을 볼 수 있습니다.</p><p><b>구글 플레이 출시 준비 중</b></p><a class="go" href="drawing-viewer.html">도면뷰어 자세히 보기</a></div><div class="duo"><img class="ph" src="assets/2d.webp" width="624" height="1248" loading="lazy" alt="도면뷰어에서 2D 도면을 연 화면"><img class="ph" src="assets/cut.webp" width="624" height="1248" loading="lazy" alt="도면뷰어에서 3D 모델을 자른 화면"></div></div></section>
+<style>.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,4vw,48px);margin-top:28px}.how p{color:var(--soft);margin-top:6px}@media(max-width:700px){.how{grid-template-columns:minmax(0,1fr)}}</style>
+<section class="band"><h2>만들 때 지키는 것</h2><div class="how"><div><h3>쓰는 법이 쉬워야 합니다</h3><p>설명서를 읽지 않아도 처음 화면에서 할 일이 보이게 만듭니다.</p></div><div><h3>필요 없는 정보는 묻지 않습니다</h3><p>기능에 꼭 필요하지 않으면 가입도 개인정보도 요구하지 않습니다.</p></div><div><h3>광고와 비용은 숨기지 않습니다</h3><p>광고가 있는 제품은 어디에 나오는지 미리 알립니다.</p></div></div></section>
+</main>
+<footer class="band" id="contact"><h2>문의</h2><dl><dt>상호</dt><dd>글리 (glee)</dd><dt>대표</dt><dd>이경호</dd><dt>이메일</dt><dd><a href="mailto:ehdvkflehd@gmail.com">ehdvkflehd@gmail.com</a></dd></dl><p><a href="privacy.html">개인정보처리방침</a></p></footer>
+</body></html>
